@@ -4,6 +4,9 @@ CorpoAyapel es una entidad sin ánimo de lucro que promueve el desarrollo sosten
 tres líneas estratégicas: social, ambiental y económica. Principalmente el trabajo desarrollado en la línea socioeconómica se evidencia en el 
 proyecto de Artesanías, una pagina web en la cual se comercializan productos elaborados por los artesanos de la comunidad de Ayapel.
 
+# Usuarios
+
+
 # Planteamiento del problema: 
 CorpoAyapel pone a disposición de sus clientes un página web 100% funcional. Sin embargo, no ha tenido la acogida ni 
 los resultados esperados. Esto se debe en gran medida a problemas en la persistencia del diseño, aspectos fundamentales como un diseño responsivo que le permita a los clientes ingresar desde diferentes dispositivos, no están presentes imposibilitando  una buena navegabilidad en la página.
@@ -19,7 +22,7 @@ podría incentivar a un más la intención de compra.
 
 Después de hacer un diagnóstico de las necesidades y problemáticas de la página de Artesanías corpoAyapel, se plantea el desarrollo de una nueva plataforma web que contenga: 
  * Sección testimonios de los artesanos: Donde el usuario podrá conocer un poco de la historia de los artesanos. además de poder aceeder con un solo clic al perfil de Instagram de corpoAyapel, donde actualmente se publican con mayor detalle estas historias.
- * Funcionalidades del administrador: 
+ * Funcionalidades del administrador: Desde el aplicativo Sanity, se podrá hacer una gestión eficiente del contenido de la página, permitiendo crear, modificar y eliminar productos dinámicamente. 
 
 
 
